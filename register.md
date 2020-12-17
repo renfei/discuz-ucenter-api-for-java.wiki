@@ -1,3 +1,5 @@
+原文：[https://code.google.com/archive/p/discuz-ucenter-api-for-java/wikis/register.wiki](https://code.google.com/archive/p/discuz-ucenter-api-for-java/wikis/register.wiki)
+
 ```java
 Client uc = new Client();
 
